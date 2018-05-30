@@ -1,3 +1,3 @@
 # wiki home
 
-[docker](how to use)
+[docker-gollum](docker-gollum)
