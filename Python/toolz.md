@@ -1,0 +1,5 @@
+- curried
+- dictoolz
+- functoolz
+- itertoolz
+- ...
