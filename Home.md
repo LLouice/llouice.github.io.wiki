@@ -2,29 +2,29 @@
 
 ## Python
 
-[Python](str)
-[Python](toolz)
+- [str](str)
+- [toolz](toolz)
 
 ## Django
 
-[Django](database)
-[Django](models)
-[Django](shell)
-[Django](urls)
-[Django](views)
-[Django](play_with_js)
-[Django](Summary)
+- [database](database)
+- [models](models)
+- [shell](shell)
+- [urls](urls)
+- [views](views)
+- [play_with_js](play_with_js)
+- [Summary](Summary)
 
 ## golang
 
-[golang](constant)
-[golang](stringer)
-[golang](error)
+- [constant](constant)
+- [stringer](stringer)
+- [error](error)
 
 ## gollum
 
-[docker-gollum](docker-gollum)
+- [docker-gollum](docker-gollum)
 
 ## VsCode
 
-[VsCode](symbol)
+- [VsCode](symbol)
